@@ -201,17 +201,6 @@ export STC_MODEL=llavaov7b RESULTS_ROOT=$PWD/results/llavaov7b; R=$RESULTS_ROOT;
 python -m stc.experiments.compare_models --results $PWD/results     # table across models (Qwen at the root)
 ```
 
-## Citation
-
-```bibtex
-@misc{sathyavenkatesh2026secondlook,
-  title  = {Second Look, Second Thought: Evidence Search and Event Verification for Repairing
-            Transition Logs in Visual State Tracking},
-  author = {Sathya Venkatesh, Pavan Kumar and Girmal, Rishiraj},
-  note   = {COMPSCI 670 course project, University of Massachusetts Amherst},
-  year   = {2026}
-}
-```
 
 ## Acknowledgements
 
