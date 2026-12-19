@@ -1,0 +1,12 @@
+# Python 3.10. Lower bounds; tested on Unity (A100-80GB) with these packages.
+numpy>=1.24
+pillow>=9.0
+opencv-python-headless>=4.8
+torch>=2.1
+torchvision
+transformers>=4.57      # Qwen3-VL and LLaVA-OneVision; Molmo2-4B needs transformers==4.57.1 (separate env, see stc/unity/setup_model.sh)
+accelerate>=0.26
+peft
+scikit-learn
+matplotlib
+pytest

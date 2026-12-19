@@ -1,0 +1,9 @@
+# Stage 0 pilot. Designed to install into the existing `vstat` conda env (Python 3.10).
+# Lower bounds only, so pip won't upgrade what VSTAT's lmms-eval already pinned.
+# Install with:  pip install -r requirements.txt      (no -U)
+numpy>=1.24
+pillow>=9.0
+opencv-python-headless>=4.8
+torch>=2.1
+transformers>=4.57   # first release line with Qwen3-VL; the vstat env should already satisfy this
+accelerate>=0.26
